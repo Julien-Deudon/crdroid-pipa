@@ -44,3 +44,6 @@ variant uses the crDroid `16.0-pipa` trees with local fixes.
 ## Maintainer
 Julien Deudon — questions and bug reports in the
 [XDA thread](https://xdaforums.com/t/rom-17-0-unofficial-crdroid-13-x-xiaomi-pad-6-pipa.4811652/).
+
+## Support
+Optional tip jar: https://ko-fi.com/quasar19414
